@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>danimateo18_ – Reserva tu cita</title>
+<style>
+:root{
+  --bg:#F6F5F1; --ink:#14213D; --muted:#4E5870; --red:#C8312B; --line:#D9D6CC; --btn-text:#fff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0E1729; --ink:#F2F1EC; --muted:#A9B2C6; --red:#E0453E; --line:#2A3752; }
+}
+:root[data-theme="dark"]{ --bg:#0E1729; --ink:#F2F1EC; --muted:#A9B2C6; --red:#E0453E; --line:#2A3752; }
+html{ scroll-padding-top:env(safe-area-inset-top,0px); }
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main{ max-width:640px; margin:0 auto; padding:0 22px 48px; }
+h1,h2{ font-family:Georgia,"Times New Roman",serif; line-height:1.1; margin:0; }
+h1{ font-size:clamp(2.6rem,11vw,4rem); font-weight:700; padding-top:44px; }
+h2{ font-size:1.6rem; margin-bottom:14px; }
+.lead{ color:var(--muted); max-width:34ch; margin:14px 0 26px; }
+.btn{ display:inline-block; background:var(--red); color:var(--btn-text); font-weight:700; font-size:1.05rem;
+  padding:15px 28px; border-radius:6px; text-decoration:none; }
+.btn:focus-visible{ outline:3px solid var(--ink); outline-offset:3px; }
+.btn.alt{ background:transparent; color:var(--ink); border:2px solid var(--ink); padding:13px 26px; }
+.cta{ display:flex; flex-wrap:wrap; gap:12px; }
+.pole{ height:22px; margin:38px 0 6px;
+  background:repeating-linear-gradient(-45deg,var(--red) 0 14px,#fff 14px 28px,#1F4E9E 28px 42px,#fff 42px 56px);
+  background-size:79.2px 79.2px; animation:slide 5s linear infinite; }
+@keyframes slide{ to{ background-position:79.2px 0; } }
+@media (prefers-reduced-motion:reduce){ .pole{ animation:none; } }
+section{ margin-top:38px; }
+.menu{ list-style:none; margin:0; padding:0; }
+.menu li{ display:flex; align-items:baseline; gap:8px; padding:9px 0; }
+.menu li::after{ content:""; order:2; flex:1; border-bottom:2px dotted var(--line); }
+.menu .name{ order:1; }
+.menu .price{ order:3; font-weight:700; }
+.menu small{ display:block; color:var(--muted); font-size:.85rem; }
+dl{ margin:0; display:grid; grid-template-columns:auto 1fr; gap:6px 18px; }
+dt{ color:var(--muted); }
+dd{ margin:0; }
+footer{ margin-top:44px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>danimateo18_</h1>
+  <p class="lead">Corte, barba y buen rato. Elige tu hora en un minuto, sin llamadas ni mensajes.</p>
+  <div class="cta"><a class="btn" href="https://calendar.app.google/ykexT6vvRG6Uz6As8" target="_blank" rel="noopener noreferrer">Reservar cita</a></div>
+  <p style="color:var(--muted);font-size:.9rem;margin-top:12px">Al reservar, elige si quieres corte o corte y barba. Te enviamos un recordatorio por email el día antes.</p>
+  <p style="color:var(--muted);font-size:.9rem;margin-top:8px">Si el botón no abre nada, copia el enlace: calendar.app.google/ykexT6vvRG6Uz6As8</p>
+
+  <div class="pole" role="presentation"></div>
+
+  <section>
+    <h2>Servicios</h2>
+    <ul class="menu">
+      <li><span class="name">Corte<small>1 hora</small></span><span class="price">7 €</span></li>
+      <li><span class="name">Corte y barba<small>1 hora</small></span><span class="price">7 €</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Horario y ubicación</h2>
+    <dl>
+      <dt>Lunes a viernes</dt><dd>10:00 a 13:00 y 15:00 a 20:00</dd>
+      <dt>Sábado y domingo</dt><dd>Cerrado</dd>
+      <dt>Dirección</dt><dd>Peluquería Yoli<br>C/ Cura Beneite, nº 2<br>La Murada, Orihuela</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta"><a class="btn" href="https://calendar.app.google/ykexT6vvRG6Uz6As8" target="_blank" rel="noopener noreferrer">Reservar cita</a></div>
+  </section>
+
+  <footer>¿No puedes venir? Avísanos con tiempo para dar tu hora a otra persona.</footer>
+</main>
+</body>
+</html>
